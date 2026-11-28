@@ -35,18 +35,17 @@ function processInput( input: InputType ): string | number {
 
 
 
-function formatCoordinate(coordinate: readonly [number, number, string]
+function formatCoordinate(
+  coordinate: readonly [number, number, string]
 ): string {
 
-    const [latitude, longitude, locationName] = coordinate;
+  const [latitude, longitude, locationName] = coordinate;
 
-    return `"Location: ${locationName} (${latitude}, ${longitude})"`;
+  return `Location: ${locationName} (${latitude}, ${longitude})`;
 }
 
-
-
 formatCoordinate([23.81, 90.41, "Dhaka"]);
-  formatCoordinate([22.35, 91.78, "Chittagong"]);
+formatCoordinate([22.35, 91.78, "Chittagong"]);
 
 
 
