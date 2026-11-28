@@ -44,8 +44,6 @@ function formatCoordinate(
   return `Location: ${locationName} (${latitude}, ${longitude})`;
 }
 
-formatCoordinate([23.81, 90.41, "Dhaka"]);
-formatCoordinate([22.35, 91.78, "Chittagong"]);
 
 
 
@@ -128,7 +126,7 @@ class Manager extends Employee {
     }
 }
 
-       const manager = new Manager("Alice", 50000, "Engineering");
+      
 
 
 
