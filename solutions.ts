@@ -109,7 +109,7 @@ class Employee {
     }
 
     getDetails(): string {
-        return `"Employee: ${this.name}, Base Salary: ${this.baseSalary}"`;
+        return `Employee: ${this.name}, Base Salary: ${this.baseSalary}`;
     
     
     }
@@ -124,7 +124,7 @@ class Manager extends Employee {
     }
 
     getRoleInfo(): string {
-        return `"Manager of ${this.department}: ${this.name}"`;
+        return `Manager of ${this.department}: ${this.name}`;
     }
 }
 
